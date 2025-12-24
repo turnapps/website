@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Edit Settings JSON directly - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+<div class="row">
+			<h1>Edit Settings JSON directly</h1>
+<div class="entry-body col-md-9">
+<p>The TurnEdit settings is built with JSON. Here's how to edit settings JSON directly:</p>
+<h2 class="wp-block-heading">Warning</h2>
+<ul class="wp-block-list">
+<li>Syntax error: If JSON file have syntax error, occurs settings load error and loads default settings. It's highly recommended check JSON syntax manually.</li>
+<li>Backup settings file: It's highly recommended to backup JSON file.</li>
+</ul>
+<h2 class="wp-block-heading">1. Open a settings JSON file in any text editor</h2>
+<ol class="wp-block-list">
+<li>JSON file location: <code>C:\Users\{username}\AppData\Roaming\TurnEdit\turnedit-settings.json</code></li>
+<li>Open a settings file in explorer, or text editor.</li>
+</ol>
+<h2 class="wp-block-heading">2. Reload settings</h2>
+<ol class="wp-block-list">
+<li>If you opened settings window, close it.</li>
+<li>Open settings.</li>
+<li>Do nothing and click "OK" button.</li>
+</ol>
+</div>
+<!--#include virtual="/turnedit/parts/aside-docs.html"-->
+</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>	

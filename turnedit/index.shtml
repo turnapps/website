@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>TurnEdit - A lightweight text editor for Windows</title>
+        <meta property="og:url" content="https://turnapps.f5.si"/>
+        <meta property="og:type" content="website"/>
+        <meta property="og:title" content="TurnEdit - A lightweight text editor for Windows"/>
+        <meta property="og:description" content="A lightweight text editor."/>
+        <meta property="og:site_name" content="TurnEdit"/>
+        <meta name="description" content="A lightweight text editor." />
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+				<div class="entry-body container">
+<div class="container">
+    <div class="row align-items-center">
+        <div class="col-md-5 py-5">
+            <h1 class="text-start mb-3" style="font-size: 3.6rem;">TurnEdit</h1>
+            
+            <p class="text-start mb-4">TurnEdit is an lightweight and modern text editor written in C#.</p>
+            
+            <div class="d-flex gap-3">
+                <a href="/turnedit/download" class="btn btn-primary btn-lg">Download</a>
+                
+                <a href="#" class="btn btn-outline-secondary btn-lg">Contribute</a>
+            </div>
+        </div>
+
+        <div class="col-md-7 py-5">
+            <figure class="my-5">
+                <img src="/contents/images/WS000039.jpg" alt="Screenshot of TurnEdit" class="img-fluid rounded shadow-lg">
+                </figure>
+        </div>
+    </div>
+</div>
+    
+    <hr class="my-5">
+
+    <h3 class="text-center mt-5">TurnEdit vs other text &amp; code editors</h3>
+    <p class="text-center mb-5">With reduced CPU and memory usage, async file writing/reading, why wouldn't you consider making the switch?</p>
+
+    <div class="row text-center mb-5">
+        <div class="col-md-4 mb-4">
+            <div class="p-3 border rounded h-100">
+                <h2 class="h4">CPU usage</h2>
+                <p>This is a WPF strong point. you can run faster in 4GB memory.</p>
+                <p>ATOM → <strong class="text-danger">High</strong></p>
+                <p>TurnEdit → <strong class="text-success">Low</strong></p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="p-3 border rounded h-100">
+                <h2 class="h4">Memory usage</h2>
+                <p>Thanks for .NET we've seen - low RAM usage.</p>
+                <p>ATOM → <strong class="text-danger">300MB</strong></p>
+                <p>TurnEdit - <strong class="text-success">50MB</strong></p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="p-3 border rounded h-100">
+                <h2 class="h4">Community</h2>
+                <p>With open source, can contribute everyone, grand community.</p>
+                <p>EmEditor - <strong class="text-danger">Closed source</strong></p>
+                <p>TurnEdit - <strong class="text-success">Open source</strong></p>
+            </div>
+        </div>
+    </div>
+    
+    <hr class="my-5">
+
+    <div class="bg-primary text-white p-3 text-center my-4 rounded">
+        <h4 class="h5 m-0">Features</h4>
+    </div>
+    
+    <h3 class="text-center mb-4">It all features equipped.</h3>
+    
+    <div class="row row-cols-1 row-cols-md-3 g-4 text-center mb-5">
+        <div class="col">
+            <div class="p-3 border rounded h-100">
+                <h5 class="h6">
+                    <span class="badge bg-secondary text-dark">Productivity</span><br>View line
+                </h5>
+                <p class="mb-0">View line to side.</p>
+            </div>
+        </div>
+        <div class="col">
+            <div class="p-3 border rounded h-100">
+                <h5 class="h6">
+                    <span class="badge bg-secondary text-dark">Productivity</span><br>Multiple window
+                </h5>
+                <p class="mb-0">Create additional window using menu.</p>
+            </div>
+        </div>
+        <div class="col">
+            <div class="p-3 border rounded h-100">
+                <h5 class="h6">Easier</h5>
+                <p class="mb-0">Easy to use.</p>
+            </div>
+        </div>
+    </div>
+
+    <hr class="my-5">
+
+    <h3 class="text-center mt-5">Designed for you.</h3>
+    <p class="text-center">The text editor designed by RealRosaYT, that's from Japan.</p>
+    <p class="text-center mb-5">Your contribution has improve TurnEdit, please contribute!</p>
+</div>
+			</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>

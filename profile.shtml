@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Profile - TurnApps</title>
+        <meta property="og:url" content="https://turnapps.f5.si/profile.shtml"/>
+        <meta property="og:type" content="website"/>
+        <meta property="og:title" content="Profile - TurnApps"/>
+        <meta property="og:description" content="Create a Windows app with magic."/>
+        <meta property="og:site_name" content="TurnApps"/>
+        <meta name="description" content="Create a Windows app with magic." />
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/parts/header.html"-->
+			<div class="content">
+                <div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+				<div class="p-3 mb-2 bg-primary text-white text-center"><h4 class="mb-0">Profile</h4></div>
+				<!-- wp:group {"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+				<div class="wp-block-group"><img src="https://www.gravatar.com/avatar/fbcfa7ef24a23a82ecc2a43b2902fbf7?s=200" /></div>
+				<!-- /wp:group -->
+
+				<!-- wp:group {"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+				<div class="wp-block-group">TheBlockPilot</div>
+				<!-- /wp:group -->
+
+				<p class="bio m-2"></p>
+
+				<!-- wp:heading -->
+				<h2 class="wp-block-heading">Interests</h2>
+				<!-- /wp:heading -->
+
+				<!-- wp:list -->
+				<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Application development</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Gaming</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Wall hop</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Information</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Used language: Japanese(main), English</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>From: Japan</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Development goal: Simplified, and lightweight application development</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Known programming languages: HTML, CSS, JavaScript, C#, PHP</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Why started development: It's fun to writing code</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>For contacting, please contact to <a href="mailto:suzkin52655@gmail.com">suzkin52655@gmail.com</a>.</p>
+<!-- /wp:paragraph -->
+			</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>

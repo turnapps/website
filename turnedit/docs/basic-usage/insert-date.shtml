@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Insert date - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+<div class="row">
+			<h1>Insert date</h1>
+<div class="entry-body col-md-9">
+<!-- wp:paragraph -->
+<p>To insert date and time, do below:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>1. Click Navigation(Edit &gt; Insert date and time)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":291,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="/contents/images/nav-edit.png" alt="" class="wp-image-291"/></figure>
+<!-- /wp:image -->
+</div>
+<!--#include virtual="/turnedit/parts/aside-docs.html"-->
+</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>	

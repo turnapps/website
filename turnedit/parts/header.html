@@ -1,0 +1,57 @@
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+	<a class="navbar-brand" href="/turnedit">TurnEdit</a>
+    <button class="navbar-toggler p-0 border-0" type="button" id="navbarSideCollapse" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="navbar-collapse offcanvas-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="/turnedit">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="/turnedit/download">Download</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="/turnedit/docs">Docs</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="/feedback">Feedback</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="/turnedit/news">News</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="/forum">Forum</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="/turnedit/dev">Developers</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="/">TurnApps</a>
+        </li>
+      </ul>
+	  		<div class="d-flex align-items-center">
+			<form method="GET" action="/search" class="d-flex flex-row">
+				<input type="search" name="q" id="search" placeholder="Search..." class="form-control">
+				<button type="submit" class="btn btn-primary">Search</button>
+			</form>
+		</div>
+        <div class="d-flex align-items-center me-3">
+          <a href="https://github.com/turnapps" class="nav-link px-2 link-body-emphasis" target="_blank" rel="noopener noreferrer" title="GitHub">
+            <i class="bi bi-github" style="font-size: 1.2rem;"></i>
+          </a>
+          <a href="https://x.com/turnapps_" class="nav-link px-2 link-body-emphasis" target="_blank" rel="noopener noreferrer" title="X (Twitter)">
+            <i class="bi bi-twitter-x" style="font-size: 1.1rem;"></i>
+          </a>
+        </div>
+        <div class="dropdown text-end dropstart" id="accountDropDown" title="My account">
+          <a href="" class="d-block link-body-emphasis text-decoration-none dropdown-toggle" id="accountAvatarLink" data-bs-toggle="dropdown" aria-expanded="false">
+            <img src="" alt="" width="32" height="32" class="rounded-circle" id="accountAvatar">
+          </a>
+          <ul class="dropdown-menu text-small" id="accountMenu">
+            </ul>
+        </div>
+    </div>
+  </div>
+</nav>

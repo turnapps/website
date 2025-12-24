@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Installing or Upgrading - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+<div class="row">
+			<h1>How to fix settings load errors</h1>
+<div class="entry-body col-md-9">
+<p>If occur settings load error when TurnEdit startup, or opening settings screen, try below:</p>
+<h2 class="wp-block-heading">Fix the settings file</h2>
+<p>If found JSON error, try below:</p>
+<ul class="wp-block-list">
+<li>Check that it doesn't contain syntax errors.</li>
+<li>Check a settings file is JSON properly.</li>
+</ul>
+<h3 class="wp-block-heading">File encoding problem</h3>
+<ul class="wp-block-list">
+<li>Check an encoding of settings file is UTF-8.</li>
+<li>Check a line break code of settings file is CRLF.</li>
+</ul>
+<h2 class="wp-block-heading">Check a file is accessible</h2>
+<ul class="wp-block-list">
+<li>Check a permission of settings file is granted.</li>
+</ul>
+<h2 class="wp-block-heading">Others</h2>
+<p>If this problem continues, please post question to <a href="https://turnapps.f5.si/turnedit/the-forum/">forum</a>.</p>
+</div>
+<!--#include virtual="/turnedit/parts/aside-docs.html"-->
+</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>	

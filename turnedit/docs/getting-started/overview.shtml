@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Overview - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+<div class="row">
+			<h1>Overview</h1>
+<div class="entry-body col-md-9">
+<p>TurnEdit is a lightweight Fluent UI text editor for Windows.Our mission is develop lightweight and scalable software.Built on open source community. TurnEdit highlights performance.</p>
+<img src="/contents/images/WS000039.jpg" class="img-fluid" />
+</div>
+<!--#include virtual="/turnedit/parts/aside-docs.html"-->
+</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>	

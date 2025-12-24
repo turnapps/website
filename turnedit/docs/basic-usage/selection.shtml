@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Selection - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+<div class="row">
+			<h1>Selection</h1>
+<div class="entry-body col-md-9">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Normal selection</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Usage</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Click, and drag.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Push "Shift" key and left or right key.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Multi-line selection</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Usage</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Click, and drag.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Push "Shift" key and left or right or up or down key.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Word selection</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Usage</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Double-click the word.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+</div>
+<!--#include virtual="/turnedit/parts/aside-docs.html"-->
+</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>	

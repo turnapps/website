@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Download - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+			<div class="nav-scroller bg-body shadow-sm">
+				<nav class="nav nav-underline container" aria-label="Secondary navigation">
+					<h5 class="my-auto"><a class="text-decoration-none text-body my-auto" href="/turnedit/download">Download</a></h5>
+					<a class="nav-link" href="/turnedit/archive">Release archive</a>
+				</nav>
+			</div>
+			<div class="entry-body">
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="btn btn-primary download" href="">Loading...</a></div>
+</div>
+<p><a class="portable-version" href="">.zip</a></p>
+<p><a href="/" title="Older releases">Older releases</a></p>
+<h2 class="wp-block-heading">Source code</h2>
+<p>A. you can download source code in GitHub.</p>
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="btn btn-outline-secondary" href="https://github.com/turnapps/TurnEdit/releases/" target="_blank" rel="noreferrer noopener">Download source code(external site)</a></div>
+</div>
+<script>
+async function getLatestReleaseVersion() {
+const response = await fetch("https://api.github.com/repos/turnapps/TurnEdit/releases/latest");
+const data = await response.json();
+const latestVersion = data.tag_name;
+return latestVersion;
+}
+
+document.addEventListener("DOMContentLoaded", async function() {
+ var version = await getLatestReleaseVersion();
+  if (version) {
+    const downloadButton = document.querySelector(".download");
+    downloadButton.href = `/turnedit/thanks-for-downloading?v=` + version + `&c=turnedit-setup.exe`;
+    downloadButton.innerText = "Download TurnEdit";
+    document.querySelector(".portable-version").href = `/turnedit/thanks-for-downloading?v=` + version + `&c=turnedit-portable-` + version + ".zip";
+  } else {
+    console.log('Could not get the version.');
+  }
+});
+</script>
+</div>
+			</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>

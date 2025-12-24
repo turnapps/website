@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Installing or Upgrading - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+<div class="row">
+			<h1>Installing or Upgrading</h1>
+<div class="entry-body col-md-9">
+<h2 class="wp-block-heading">Install</h2>
+<h4 class="wp-block-heading">Download &amp; Install in Website</h4>
+<ol class="wp-block-list">
+<li><a href="/download.html" title="Download TurnEdit">Click this</a>.</li>
+<li>Click the download button.</li>
+<li>Open explorer and then click "turnedit-setup.exe"</li>
+</ol>
+<h3 class="wp-block-heading">Installing in command line</h3>
+<h4 class="wp-block-heading">Command prompt(cmd.exe)</h4>
+<p>Type the command below(you must be execute command prompt in administrator):</p>
+<pre class="wp-block-code"><code>cd %USERPROFILE%\Downloads
+curl -L https://github.com/RealRosaYT/TurnEdit/releases/download/[version]/turnedit-setup.exe -o turnedit-setup.exe
+start turnedit-setup.exe</code></pre>
+<h4 class="wp-block-heading">PowerShell</h4>
+<p>Type the command below(you must be execute powershell in administrator):</p>
+<pre class="wp-block-code"><code>Set-Location "$env:USERPROFILE\Downloads"
+Invoke-WebRequest -Uri "https://github.com/RealRosaYT/TurnEdit/releases/download/[version]/turnedit-setup.exe" -OutFile "turnedit-setup.exe"
+Start-Process "turnedit-setup.exe"</code></pre>
+<h2 class="wp-block-heading">Upgrading</h2>
+<ol class="wp-block-list">
+<li>If not opened TurnEdit, open it.</li>
+<li>Navigate menu: Help &gt; Update TurnEdit</li>
+</ol>
+</div>
+<!--#include virtual="/turnedit/parts/aside-docs.html"-->
+</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>	

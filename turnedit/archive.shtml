@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Release archive - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+				<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+				<div class="nav-scroller bg-body shadow-sm">
+					<nav class="nav nav-underline container" aria-label="Secondary navigation">
+						<h5 class="my-auto"><a class="text-decoration-none text-body my-auto" href="/turnedit/download">Download</a></h5>
+						<a class="nav-link active" href="/turnedit/archive">Release archive</a>
+					</nav>
+				</div>
+				<div class="entry-body">
+					<h1 class="m-3">TurnEdit release archive</h1>
+					<p class="m-3">This page lists all TurnEdit versions ever released. Click to download the Portable version or Setup executable.</p>
+					<noscript><p class="alert alert-warning">You must enable JavaScript to display this page.</p></noscript>
+					<div id="releases-container" class="m-3">
+						<p>
+							<div class="spinner-border text-primary" role="status"></div>
+							<p>Loading...</p>
+						</p>
+					</div>
+				</div>
+				<script src="/assets/js/turnedit-archive.js" defer></script>
+			</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Saving file - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+<div class="row">
+			<h1>Saving file</h1>
+<div class="entry-body col-md-9">
+<!-- wp:paragraph -->
+<p>To save file do below:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Click Navigation(File > Save [or] Save As)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Input file name</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Click "save".</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Here's visually explanation:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>1. Click Navigation(File &gt; Save [or] Save As)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":292,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="/contents/images/nav-file.png" alt="" class="wp-image-292"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>2. Input file name</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":295,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="/contents/images/save-dialog.png" alt="" class="wp-image-295"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>3. Click "save".</p>
+<!-- /wp:paragraph -->
+</div>
+<!--#include virtual="/turnedit/parts/aside-docs.html"-->
+</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>	

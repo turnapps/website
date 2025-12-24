@@ -1,0 +1,33 @@
+SetEnvIfNoCase User-Agent "Bytespider" deny_ua
+SetEnvIfNoCase User-Agent "zgrab" deny_ua
+SetEnvIfNoCase User-Agent "GPTBot" deny_ua
+Order Allow,Deny
+Allow from All
+Deny from 111.188.165.204
+Deny from 111.188.165.132
+Deny from env=deny_ua
+ErrorDocument 400 /400.shtml
+ErrorDocument 404 /404.shtml
+ErrorDocument 403 /403.shtml
+ErrorDocument 500 /500.shtml
+Options -Indexes
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteCond %{REQUEST_URI} !(\.php|\.shtml)$ [NC]
+RewriteRule ^(.+)/$ /$1 [L,R=301]
+
+RewriteRule ^forum/target/([0-9]+)(/.*)?$ /forum/target.php?id=$1 [L,QSA]
+RewriteRule ^forum/category/([0-9]+)(/.*)?$ /forum/category.php?id=$1 [L,QSA]
+RewriteRule ^forum/topic/([0-9]+)(/.*)?$ /forum/topic.php?id=$1 [L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}\.shtml -f
+RewriteRule ^(.*)$ $1.shtml [L]

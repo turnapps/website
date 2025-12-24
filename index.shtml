@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head prefix="og: https://ogp.me/ns#">
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>TurnApps - Create a Windows app with magic</title>
+        <meta property="og:url" content="https://turnapps.f5.si"/>
+        <meta property="og:type" content="website"/>
+        <meta property="og:title" content="TurnApps - Create a Windows app with magic"/>
+        <meta property="og:description" content="Create a Windows app with magic."/>
+        <meta property="og:site_name" content="TurnApps"/>
+        <meta name="description" content="Create a Windows app with magic." />
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/parts/header.html"-->
+			<div class="content">
+				<div class="alert alert-primary m-4 shadow-sm overflow-hidden" style="border-left: 5px solid #0d6efd;">
+					<div class="row align-items-center">
+						<div class="col-md-8">
+							<h4 class="alert-heading mb-1">RealRosa × TheBlockPilot</h4>
+							<p class="mb-0">We are excited to annouce our partnership with <strong>TheBlockPilot</strong> and <strong>RealRosa</strong> to create TurnEdit 2.0 easter egg!</p>
+						</div>
+						<div class="col-md-4 text-end">
+							<div class="d-flex">
+								<img src="/contents/images/realrosa.jpg" title="RealRosa" alt="RealRosa" width="100" class="img-fluid rounded-circle border border-2 border-primary me-2">
+								<p class="my-auto" style="margin-left: 10px;margin-right: 10px;">×</p>
+								<img src="https://www.gravatar.com/avatar/fbcfa7ef24a23a82ecc2a43b2902fbf7?s=100" title="TheBlockPilot" alt="TheBlockPilot" class="img-fluid rounded-circle border border-2 border-secondary ms-2">
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="d-flex m-4">
+					<img src="https://www.gravatar.com/avatar/fbcfa7ef24a23a82ecc2a43b2902fbf7?s=200" class="img-fluid m-2" width="164" height="164"/>
+					<div class="my-auto mx-3">
+						<h2>TurnApps</h2>
+						<p>Create a Windows app with magic.</p>
+					</div>
+				</div>
+				<div class="softwares m-4">
+				<div class="d-flex m-2 turnedit">
+					<div class="m-2">
+						<div class="d-flex"><img src="/contents/images/turnedit.ico" width="40" height="40" class="img-fluid m-2" /><h3 class="my-auto">TurnEdit</h3></div>
+						<p>A lightweight text editor. Works lightly on 4GB memory.</p>
+					</div>
+					<div class="m-2 align-items-start d-flex my-auto">
+						<a href="/turnedit" class="btn btn-secondary m-2">Learn more</a>
+						<a href="/turnedit/download" class="btn btn-primary m-2">Download</a>
+					</div>
+				</div>
+				<div class="d-flex m-2 headless">
+					<div class="m-2">
+						<div class="d-flex"><h3 class="my-auto">Headless 11 (COMING SOON!)</h3></div>
+						<p>A lightweight and private Windows modification for performance and privacy</p>
+					</div>
+					<div class="m-2 align-items-start d-flex my-auto">
+						<a href="#" class="btn btn-primary disabled m-2">Coming soon</a>
+					</div>
+				</div>
+				</div>
+			</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>

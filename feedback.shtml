@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Feedback - TurnApps</title>
+        <meta property="og:url" content="https://turnapps.f5.si"/>
+        <meta property="og:type" content="website"/>
+        <meta property="og:title" content="Feedback - TurnApps"/>
+        <meta property="og:description" content="Create a Windows app with magic."/>
+        <meta property="og:site_name" content="TurnApps"/>
+        <meta name="description" content="Create a Windows app with magic." />
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/parts/header.html"-->
+			<div class="content">
+                <div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+				<div class="p-3 mb-2 bg-primary text-white text-center"><h4 class="mb-0">Feedback</h4></div>
+				<form method="post" id="contactForm">
+					<label for="email">Email</label>
+					<input type="email" name="email" id="email" class="form-control" placeholder="Email" />
+					<label for="targetSoftware">Target software</label>
+					<input type="text" id="targetSoftware" class="form-control" name="targetsoftware">
+					<label for="subject">Subject</label>
+					<input type="text" id="subject" name="subject" class="form-control" />
+					<label for="contactBody">Body</label>
+					<textarea id="contactBody" name="contactbody" class="form-control" cols="50" rows="10"></textarea>
+					<input type="hidden" id="contactCsrfToken" name="csrftoken">
+					<div class="alert" id="contactFormErrorMessage"></div>
+					<button type="submit" id="contactFormSubmitButton" class="btn btn-primary">Submit</button>
+				</form>
+			</div>
+			<!--#include virtual="/parts/footer.html"-->
+			<script src="/assets/js/feedback.js" type="text/javascript" defer></script>
+		</div>
+	</body>
+</html>			

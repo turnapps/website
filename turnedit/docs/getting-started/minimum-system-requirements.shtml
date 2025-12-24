@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Installing or Upgrading - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+<div class="row">
+			<h1>Minimum System requirements</h1>
+<div class="entry-body col-md-9">
+<h2 class="wp-block-heading">Operating system</h2>
+<ul class="wp-block-list">
+<li>Minimum version: Windows 10 22H2 or greater</li>
+<li>.NET version: .NET is contained in the TurnEdit package; if install .NET manually, use .NET 9.</li>
+</ul>
+<h2 class="wp-block-heading">Hardware</h2>
+<ul class="wp-block-list">
+<li>CPU: 1GHz or greater</li>
+<li>Memory: Minimum 2GB or greater, recommends 4GB or greater</li>
+<li>Graphics: DirectX 9 or greater</li>
+<li>Disk free space(e.g. HDD, SSD): 400MB or greater</li>
+</ul>
+<h2 class="wp-block-heading">Notes</h2>
+<p>TurnEdit uses rendering engine as DirectX. the rendering engine can't be changed.</p>
+</div>
+<!--#include virtual="/turnedit/parts/aside-docs.html"-->
+</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>	

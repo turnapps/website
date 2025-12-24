@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Search or Replace - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+<div class="row">
+			<h1>Search or Replace</h1>
+<div class="entry-body col-md-9">
+<!-- wp:paragraph -->
+<p>To a search or replace text, do below:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>1. Click Navigation(Edit &gt; Search [or] Replace)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":291,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="/contents/images/nav-edit.png" alt="" class="wp-image-291"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>2.1. Input search or replace text</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":296,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="/contents/images/search-dialog.png" alt="" class="wp-image-296"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>2.2. If Replace, Input replace destination</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":294,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="/contents/images/replace-dialog.png" alt="" class="wp-image-294"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>3. Click "Search" or "Replace"</p>
+<!-- /wp:paragraph -->
+</div>
+<!--#include virtual="/turnedit/parts/aside-docs.html"-->
+</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>	

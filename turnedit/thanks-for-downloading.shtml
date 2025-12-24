@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Download - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+			<div class="p-3 mb-2 bg-primary text-white text-center"><h4 class="mb-0">Download</h4></div>
+<!-- wp:heading {"level":1,"className":"header-downloading"} -->
+<h1 class="wp-block-heading header-downloading">Thanks for downloading TurnEdit v</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"paragraph-one"} -->
+<p class="paragraph-one">Download starts automatically. If not starting download, </p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="wp-block-cocoon-blocks-sticky-box blank-box block-box sticky">
+<p class="checksum">SHA256 checksum: </p>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<script>
+async function getSha256Hash() {
+ const urlParams = new URLSearchParams(window.location.search);
+  const version = urlParams.get("v");
+  const fileName = urlParams.get("c");
+const response = await fetch("https://api.github.com/repos/RealRosaYT/TurnEdit/releases/tags/" + version);
+const data = await response.json();
+const Sha256assets = data.assets.filter(asset => asset.name.endsWith(fileName));
+ if (Sha256assets && Sha256assets.length > 0) {
+  return Sha256assets[0].digest;
+ } else {
+  return null;
+ }
+}
+
+document.addEventListener("DOMContentLoaded", async function() {
+  const urlParams = new URLSearchParams(window.location.search);
+  const version = urlParams.get("v");
+  const fileName = urlParams.get("c");
+  const checksum = await getSha256Hash();
+  if (checksum) {
+  document.querySelector(".header-downloading").textContent = document.querySelector(".header-downloading").textContent.concat("", version + "!");
+ const directDownload = document.createElement("a");
+ directDownload.textContent = "click this.";
+ directDownload.href = "https://github.com/turnapps/TurnEdit/releases/download/" + version + "/" + fileName;
+ directDownload.classList.add("directDownload");
+ directDownload.setAttribute("download", "");
+ document.querySelector(".paragraph-one").innerHTML = document.querySelector(".paragraph-one").innerHTML.concat("", directDownload.outerHTML);
+ const trimmedChecksum = checksum.replace(/^sha256:/, "");
+ document.querySelector(".checksum").textContent = document.querySelector(".checksum").textContent + trimmedChecksum;
+directDownload.click();
+ } else {
+  document.querySelector(".header-downloading").textContent = "The downloading file is not found.";
+  document.querySelector(".paragraph-one").textContent = "The downloading file is not found, please check a URL.";
+ }
+});
+</script>
+<!-- /wp:html -->
+			</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>

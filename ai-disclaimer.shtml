@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>AI Disclaimer - TurnApps</title>
+        <meta property="og:url" content="https://turnapps.f5.si/profile.shtml"/>
+        <meta property="og:type" content="website"/>
+        <meta property="og:title" content="AI Disclaimer - TurnApps"/>
+        <meta property="og:description" content="Create a Windows app with magic."/>
+        <meta property="og:site_name" content="TurnApps"/>
+        <meta name="description" content="Create a Windows app with magic." />
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/parts/header.html"-->
+			<div class="content">
+                <div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+				<div class="p-3 mb-2 bg-primary text-white text-center"><h4 class="mb-0">AI Disclaimer</h4></div>
+				<p>TurnApps uses Google Gemini to generate the text and image that we publish on TurnApps. This page describes our approach for using Gemini to generate content of TurnApps.</p>
+				<p>We are adding article to TurnApps that contain AI-generated content.</p>
+				<h2>Our mission</h2>
+				<p>TurnApps is committed to providing accurate and reliable documentation and news, and by leveraging AI-generated content, we can provide even better documentation and news.</p>
+				<p>TurnApps understands that AI-generated content is not always accurate, and if the generated content is inaccurate, we will proofread it.</p>
+				<h2>Augmentation</h2>
+				<p>For articles or images that contain AI-generated content, content creators can use AI to enhance their content creation.</p>
+				<p>For example, authors plan what content to include and request Gemini to generate the content. Authors then review the AI-generated content for accuracy and proofread it as needed.</p>
+				<h2>Verification</h2>
+				<p>Our authors review all AI-generated content and proofread it where necessary. After validation is complete, articles are checked for formatting errors and accuracy of terminology and language. Content is published only if all validations pass.</p>
+			</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>

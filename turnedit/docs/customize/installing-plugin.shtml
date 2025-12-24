@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<!--#include virtual="/parts/head.html"-->
+		<title>Installing plugin - TurnEdit</title>
+	</head>
+	<body>
+		<div class="container">
+			<!--#include virtual="/turnedit/parts/header.html"-->
+			<div class="content">
+			<div class="m-2"><ol class="breadcrumb-list breadcrumb"></ol></div>
+<div class="row">
+			<h1>Installing plugin</h1>
+<div class="entry-body col-md-9">
+<p class="lead">This guide explains how to manually install plugins for TurnEdit. This process is consistent across all versions of TurnEdit.</p>
+
+    <div class="important-note alert alert-warning">
+        <i class="bi bi-exclamation-triangle-fill me-2"></i>
+        <strong>Security Requirement:</strong> The <code>sha256.txt</code> file is <strong>mandatory</strong> for all plugins to ensure integrity and prevent unauthorized modifications.
+    </div>
+
+	<div class="alert alert-warning">Plugins must be .NET assembly.</div>
+    <div class="step-card">
+        <h3><span class="step-number">01.</span>Prepare Plugin Files</h3>
+        <p>Plugins are typically distributed as <code>.zip</code> files. Extract the zip file to a temporary location. You should find at least the following two files:</p>
+        <ul>
+            <li><code>YourPluginName.dll</code> (The actual plugin file)</li>
+            <li><code>sha256.txt</code> (Checksum file for security)</li>
+        </ul>
+    </div>
+
+    <div class="step-card">
+        <h3><span class="step-number">02.</span>Locate Installation Directory</h3>
+        <p>Open the folder where <code>TurnEdit.exe</code> is installed. You will find two essential folders:</p>
+        <div class="directory-tree mt-3">
+            TurnEdit/ <br>
+            ├── TurnEdit.exe<br>
+            ├── <strong>plugins/</strong> (Place DLLs here)<br>
+            └── <strong>checksums/</strong> (Place TXT files here)
+        </div>
+    </div>
+<div class="step-card">
+        <h3><span class="step-number">03.</span>Deploy Files</h3>
+        <p>Move the extracted files to their respective directories. <strong>The checksum file must match the plugin's filename.</strong></p>
+        <table class="table table-dark table-hover mt-3">
+            <thead>
+                <tr><th>Original File</th><th>Destination & Renaming</th></tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>Example.dll</code></td>
+                    <td><code>/plugins/<strong>Example.dll</strong></code></td>
+                </tr>
+                <tr>
+                    <td><code>sha256.txt</code></td>
+                    <td><code>/checksums/<strong>Example-sha256.txt</strong></code></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="step-card">
+        <h3><span class="step-number">04.</span>Restart TurnEdit</h3>
+        <p>Restart TurnEdit to apply the changes. The software will verify the <code>.dll</code> against the <code>sha256.txt</code> in the checksums folder before loading.</p>
+    </div>
+
+    <div class="mt-5 text-center">
+        <p>Having trouble? Contact support at <a href="mailto:turnapps@f5.si">turnapps@f5.si</a></p>
+        <a href="https://github.com/turnapps" class="btn btn-outline-light btn-sm"><i class="bi bi-github me-2"></i>View on GitHub</a>
+    </div>
+</div>
+<!--#include virtual="/turnedit/parts/aside-docs.html"-->
+</div>
+			<!--#include virtual="/parts/footer.html"-->
+		</div>
+	</body>
+</html>	
